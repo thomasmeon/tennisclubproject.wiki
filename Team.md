@@ -1,6 +1,8 @@
 Role ? 
 Corentin Doré
-![](https://github.com/thomasmeon/tennisclubproject/blob/master/17991512_10209534211731859_1884791852209290161_o.jpg | width=100)
+<img src="https://github.com/thomasmeon/tennisclubproject/blob/master/17991512_10209534211731859_1884791852209290161_o.jpg" width="48">
+
+![](https://github.com/thomasmeon/tennisclubproject/blob/master/17991512_10209534211731859_1884791852209290161_o.jpg)
 
 Role ?
 Valentin Jacquet
