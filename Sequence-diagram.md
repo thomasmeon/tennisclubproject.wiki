@@ -1,4 +1,4 @@
-Here is our Sequence Diagram : 
+Here is our Sequence Diagram : <P align=right>@Author CorentinDore 473308<P/>
 <br/><br/>
 
 /*![](https://github.com/thomasmeon/tennisclubproject/blob/master/IMG/)/*
