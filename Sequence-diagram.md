@@ -1,7 +1,7 @@
 Here is our Sequence Diagram : 
 <br/><br/>
 
-![](https://github.com/thomasmeon/tennisclubproject/blob/master/IMG/usecasefinal.png)
+/*![](https://github.com/thomasmeon/tennisclubproject/blob/master/IMG/)/*
 
 <br/>
 
