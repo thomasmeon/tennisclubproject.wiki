@@ -2,7 +2,7 @@ Corentin Doré
 Uco : 473308
 <br/><br/>
 
-<img src="https://github.com/thomasmeon/tennisclubproject/IMG/blob/master/Dore Corentin.jpg" width="200">
+<img src="https://github.com/thomasmeon/tennisclubproject/IMG/Dore Corentin.jpg" width="200">
 
 
 
