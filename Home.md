@@ -1,10 +1,11 @@
 # Welcome to our project !
 ***
 
-Course : PA165 - Enterprise Java
+Team : Brown
+
 Project : Managing a Tennis Club
 
-
+Course : PA165 - Enterprise Java
 
 
 Masaryk University - Faculty of Informatics
