@@ -5,7 +5,7 @@ Team : Brown
 Project : Managing a Tennis Club
 
 Course : PA165 - Enterprise Java
-<br/>
+<br/><br/><br/>
 
 Masaryk University - Faculty of Informatics
 
