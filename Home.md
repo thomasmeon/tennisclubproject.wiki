@@ -1,6 +1,6 @@
 ###  Welcome to our project !
 ***
-Team :<font color="#9D3E0C">Brown</font>
+Team : <font color="#9D3E0C">This is some text!</font>
  
 Project : Managing a Tennis Club
 
