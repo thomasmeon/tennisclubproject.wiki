@@ -1,15 +1,11 @@
 ###  Welcome to our project !
 ***
-
-<!DOCTYPE html>
-<html>
-<body>
-Team : <font color="#9D3E0C">This is some text!</font>
+Team : Brown
  
 Project : Managing a Tennis Club
 
 Course : PA165 - Enterprise Java
-
+<br/>
 
 Masaryk University - Faculty of Informatics
 
