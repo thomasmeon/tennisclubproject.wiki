@@ -8,3 +8,5 @@ iii) occasionally some tournaments.
 The manager can CRUD events of type ii) and iii), while for type i) users of the club need to login to reserve a place in the schedule.
 Each user can only reserve maximum 2 hours per day, and at the moment of booking they need to define the names of other participants to the reserved time (only other users of the club are allowed).
 The manager can search through the list of all users to see their profile information. He can also get for each user the statistics about the total number of hours reserved per week, per month, and yearly.
+
+<P align=right><a href="https://github.com/thomasmeon/tennisclubproject/wiki">Back to Home</a><P/>
