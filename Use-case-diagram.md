@@ -1,4 +1,4 @@
-Here is our Diagram Use Case
+Here is our Use Case Diagram
 <br/><br/>
 
 ![](https://github.com/thomasmeon/tennisclubproject/blob/master/IMG/usecasefinal.png)
