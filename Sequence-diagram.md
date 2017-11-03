@@ -1,5 +1,9 @@
 Here is our Sequence Diagram : 
+<br/><br/>
 
+![](https://github.com/thomasmeon/tennisclubproject/blob/master/IMG/usecasefinal.png)
+
+<br/>
 
 
 <br/><br/><br/><br/><br/>
