@@ -1,4 +1,4 @@
-Here is our Sequence Diagram : 
+Here is our Class Diagram : 
 <br/><br/>
 
 ![](https://github.com/thomasmeon/tennisclubproject/blob/master/IMG/Class_Diagram.png)
