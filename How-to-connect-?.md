@@ -21,4 +21,4 @@ password : bip
 
 email : millenium@falcon.com
 
-password : hanshotfirst
+password : hanshotsfirst
